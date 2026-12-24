@@ -22,6 +22,7 @@ lastpage: 288
 page: 277-288
 order: 277
 cycles: false
+bibtex_author: Quaeghebeur, Erik and Wesseling, Chris and Beauxis-Aussalet, Emma and Piovesan, Teresa and Sterkenburg, Tom
 author:
 - given: Erik
   family: Quaeghebeur

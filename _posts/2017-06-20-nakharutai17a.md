@@ -27,6 +27,7 @@ lastpage: 252
 page: 241-252
 order: 241
 cycles: false
+bibtex_author: Nakharutai, Nawapon and Troffaes, Matthias C. M. and Caiado, Camila C. S.
 author:
 - given: Nawapon
   family: Nakharutai

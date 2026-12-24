@@ -22,6 +22,7 @@ lastpage: 12
 page: 1-12
 order: 1
 cycles: false
+bibtex_author: Aliprantis, Dionissi
 author:
 - given: Dionissi
   family: Aliprantis
